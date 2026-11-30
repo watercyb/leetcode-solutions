@@ -1,9 +1,9 @@
 /*
  * Problem: 1357. Apply Discount Every n Orders
  * Difficulty: Medium
- * Link: https://leetcode.com/problems/apply-discount-every-n-orders/
+ * Link: https://leetcode.com/problems/apply-discount-every-n-orders/?envType=daily-question&envId=2026-11-30
  * Language: java
- * Date: 2026-04-16
+ * Date: 2026-11-30
  */
 
 class Cashier {
