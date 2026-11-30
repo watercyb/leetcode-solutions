@@ -4,9 +4,9 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 
 ## 📊 Statistics
 
-- **Total Problems Solved:** 580
+- **Total Problems Solved:** 581
 - **Easy:** 120 🟢
-- **Medium:** 313 🟡
+- **Medium:** 314 🟡
 - **Hard:** 147 🔴
 
 ## 📝 Problems
@@ -144,6 +144,7 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 | [1288. Remove Covered Intervals](https://leetcode.com/problems/remove-covered-intervals/?envType=daily-question&envId=2026-07-06) | 🟡 Medium | java | 2026-07-06 |
 | [1291. Sequential Digits](https://leetcode.com/problems/sequential-digits/?envType=daily-question&envId=2026-07-13) | 🟡 Medium | java | 2026-07-13 |
 | [1352. Product of the Last K Numbers](https://leetcode.com/problems/product-of-the-last-k-numbers/?envType=daily-question&envId=2026-11-23) | 🟡 Medium | java | 2026-11-23 |
+| [1357. Apply Discount Every n Orders](https://leetcode.com/problems/apply-discount-every-n-orders/?envType=daily-question&envId=2026-11-30) | 🟡 Medium | java | 2026-11-30 |
 | [1358. Number of Substrings Containing All Three Characters](https://leetcode.com/problems/number-of-substrings-containing-all-three-characters/?envType=daily-question&envId=2026-06-30) | 🟡 Medium | java | 2026-06-30 |
 | [1401. Circle and Rectangle Overlapping](https://leetcode.com/problems/circle-and-rectangle-overlapping/?envType=daily-question&envId=2026-09-19) | 🟡 Medium | java | 2026-09-19 |
 | [1477. Find Two Non-overlapping Sub-arrays Each With Target Sum](https://leetcode.com/problems/find-two-non-overlapping-sub-arrays-each-with-target-sum/?envType=daily-question&envId=2026-09-17) | 🟡 Medium | python3 | 2026-09-17 |
