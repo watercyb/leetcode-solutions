@@ -4,9 +4,9 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 
 ## 📊 Statistics
 
-- **Total Problems Solved:** 581
+- **Total Problems Solved:** 582
 - **Easy:** 120 🟢
-- **Medium:** 314 🟡
+- **Medium:** 315 🟡
 - **Hard:** 147 🔴
 
 ## 📝 Problems
@@ -137,6 +137,7 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 | [1081. Smallest Subsequence of Distinct Characters](https://leetcode.com/problems/smallest-subsequence-of-distinct-characters/?envType=daily-question&envId=2026-07-19) | 🟡 Medium | java | 2026-07-19 |
 | [1111. Maximum Nesting Depth of Two Valid Parentheses Strings](https://leetcode.com/problems/maximum-nesting-depth-of-two-valid-parentheses-strings/?envType=daily-question&envId=2026-09-30) | 🟡 Medium | java | 2026-09-30 |
 | [1190. Reverse Substrings Between Each Pair of Parentheses](https://leetcode.com/problems/reverse-substrings-between-each-pair-of-parentheses/?envType=daily-question&envId=2026-09-27) | 🟡 Medium | java | 2026-09-27 |
+| [1201. Ugly Number III](https://leetcode.com/problems/ugly-number-iii/?envType=daily-question&envId=2026-12-01) | 🟡 Medium | java | 2026-12-01 |
 | [1236. Web Crawler](https://leetcode.com/problems/web-crawler/?envType=weekly-question&envId=2026-09-29) | 🟡 Medium | java | 2026-09-29 |
 | [1254. Number of Closed Islands](https://leetcode.com/problems/number-of-closed-islands/?envType=daily-question&envId=2026-10-25) | 🟡 Medium | java | 2026-10-25 |
 | [1267. Count Servers that Communicate](https://leetcode.com/problems/count-servers-that-communicate/?envType=daily-question&envId=2026-11-08) | 🟡 Medium | java | 2026-11-08 |
