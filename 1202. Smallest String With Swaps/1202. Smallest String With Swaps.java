@@ -1,9 +1,9 @@
 /*
  * Problem: 1202. Smallest String With Swaps
  * Difficulty: Medium
- * Link: https://leetcode.com/problems/smallest-string-with-swaps/
+ * Link: https://leetcode.com/problems/smallest-string-with-swaps/?envType=daily-question&envId=2026-12-02
  * Language: java
- * Date: 2026-04-15
+ * Date: 2026-12-02
  */
 
 class Solution {
