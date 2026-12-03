@@ -4,10 +4,10 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 
 ## 📊 Statistics
 
-- **Total Problems Solved:** 585
+- **Total Problems Solved:** 586
 - **Easy:** 121 🟢
 - **Medium:** 317 🟡
-- **Hard:** 147 🔴
+- **Hard:** 148 🔴
 
 ## 📝 Problems
 
@@ -454,6 +454,7 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 | [1096. Brace Expansion II](https://leetcode.com/problems/brace-expansion-ii/?envType=daily-question&envId=2026-09-25) | 🔴 Hard | java | 2026-09-25 |
 | [115. Distinct Subsequences](https://leetcode.com/problems/distinct-subsequences/?envType=daily-question&envId=2026-09-06) | 🔴 Hard | java | 2026-09-06 |
 | [1199. Minimum Time to Build Blocks](https://leetcode.com/problems/minimum-time-to-build-blocks/?envType=weekly-question&envId=2026-08-01) | 🔴 Hard | java | 2026-08-01 |
+| [1203. Sort Items by Groups Respecting Dependencies](https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/?envType=daily-question&envId=2026-12-03) | 🔴 Hard | java | 2026-12-03 |
 | [1301. Number of Paths with Max Score](https://leetcode.com/problems/number-of-paths-with-max-score/?envType=daily-question&envId=2026-07-05) | 🔴 Hard | java | 2026-07-05 |
 | [1340. Jump Game V](https://leetcode.com/problems/jump-game-v/?envType=daily-question&envId=2026-05-24) | 🔴 Hard | java | 2026-05-24 |
 | [1345. Jump Game IV](https://leetcode.com/problems/jump-game-iv/?envType=daily-question&envId=2026-05-18) | 🔴 Hard | java | 2026-05-18 |
