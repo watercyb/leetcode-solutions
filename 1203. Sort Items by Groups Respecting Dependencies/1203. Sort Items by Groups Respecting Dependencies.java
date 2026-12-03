@@ -1,9 +1,9 @@
 /*
  * Problem: 1203. Sort Items by Groups Respecting Dependencies
  * Difficulty: Hard
- * Link: https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/
+ * Link: https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/?envType=daily-question&envId=2026-12-03
  * Language: java
- * Date: 2026-04-15
+ * Date: 2026-12-03
  */
 
 class Solution {
