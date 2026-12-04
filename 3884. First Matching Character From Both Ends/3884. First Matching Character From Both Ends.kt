@@ -1,9 +1,9 @@
 /*
  * Problem: 3884. First Matching Character From Both Ends
  * Difficulty: Easy
- * Link: https://leetcode.com/problems/first-matching-character-from-both-ends/
+ * Link: https://leetcode.com/problems/first-matching-character-from-both-ends/?envType=daily-question&envId=2026-12-04
  * Language: kotlin
- * Date: 2026-05-11
+ * Date: 2026-12-04
  */
 
 class Solution {
