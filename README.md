@@ -4,8 +4,8 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 
 ## 📊 Statistics
 
-- **Total Problems Solved:** 588
-- **Easy:** 121 🟢
+- **Total Problems Solved:** 589
+- **Easy:** 122 🟢
 - **Medium:** 317 🟡
 - **Hard:** 150 🔴
 
@@ -92,6 +92,7 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 | [3842. Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) | 🟢 Easy | rust | 2026-05-11 |
 | [3870. Count Commas in Range](https://leetcode.com/problems/count-commas-in-range/?envType=daily-question&envId=2026-09-08) | 🟢 Easy | kotlin | 2026-09-08 |
 | [3875. Construct Uniform Parity Array I](https://leetcode.com/problems/construct-uniform-parity-array-i/?envType=daily-question&envId=2026-09-02) | 🟢 Easy | java | 2026-09-02 |
+| [3884. First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/?envType=daily-question&envId=2026-12-04) | 🟢 Easy | kotlin | 2026-12-04 |
 | [3903. Smallest Stable Index I](https://leetcode.com/problems/smallest-stable-index-i/) | 🟢 Easy | python3 | 2026-05-11 |
 | [3908. Valid Digit Number](https://leetcode.com/problems/valid-digit-number/) | 🟢 Easy | kotlin | 2026-05-11 |
 | [3917. Count Indices With Opposite Parity](https://leetcode.com/problems/count-indices-with-opposite-parity/) | 🟢 Easy | kotlin | 2026-05-05 |
