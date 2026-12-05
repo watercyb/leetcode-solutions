@@ -1,9 +1,9 @@
 /*
  * Problem: 3561. Resulting String After Adjacent Removals
  * Difficulty: Medium
- * Link: https://leetcode.com/problems/resulting-string-after-adjacent-removals/
+ * Link: https://leetcode.com/problems/resulting-string-after-adjacent-removals/?envType=daily-question&envId=2026-12-05
  * Language: java
- * Date: 2026-05-08
+ * Date: 2026-12-05
  */
 
 class Solution {
