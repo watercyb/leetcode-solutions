@@ -1,9 +1,9 @@
 /*
  * Problem: 2097. Valid Arrangement of Pairs
  * Difficulty: Hard
- * Link: https://leetcode.com/problems/valid-arrangement-of-pairs/
+ * Link: https://leetcode.com/problems/valid-arrangement-of-pairs/?envType=daily-question&envId=2026-12-06
  * Language: java
- * Date: 2026-04-23
+ * Date: 2026-12-06
  */
 
 class Solution {
