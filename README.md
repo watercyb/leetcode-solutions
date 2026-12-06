@@ -4,9 +4,9 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 
 ## 📊 Statistics
 
-- **Total Problems Solved:** 591
+- **Total Problems Solved:** 592
 - **Easy:** 122 🟢
-- **Medium:** 318 🟡
+- **Medium:** 319 🟡
 - **Hard:** 151 🔴
 
 ## 📝 Problems
@@ -425,6 +425,7 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 | [48. Rotate Image](https://leetcode.com/problems/rotate-image/?envType=daily-question&envId=2026-05-04) | 🟡 Medium | java | 2026-05-04 |
 | [486. Predict the Winner](https://leetcode.com/problems/predict-the-winner/?envType=daily-question&envId=2026-08-01) | 🟡 Medium | java | 2026-08-01 |
 | [487. Max Consecutive Ones II](https://leetcode.com/problems/max-consecutive-ones-ii/?envType=weekly-question&envId=2026-11-08) | 🟡 Medium | java | 2026-11-08 |
+| [536. Construct Binary Tree from String](https://leetcode.com/problems/construct-binary-tree-from-string/?envType=weekly-question&envId=2026-12-06) | 🟡 Medium | java | 2026-12-06 |
 | [565. Array Nesting](https://leetcode.com/problems/array-nesting/) | 🟡 Medium | python3 | 2026-08-26 |
 | [61. Rotate List](https://leetcode.com/problems/rotate-list/?envType=daily-question&envId=2026-05-05) | 🟡 Medium | java | 2026-05-05 |
 | [666. Path Sum IV](https://leetcode.com/problems/path-sum-iv/?envType=weekly-question&envId=2026-10-25) | 🟡 Medium | java | 2026-10-25 |
