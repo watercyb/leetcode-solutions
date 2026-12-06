@@ -1,9 +1,9 @@
 /*
  * Problem: 536. Construct Binary Tree from String
  * Difficulty: Medium
- * Link: https://leetcode.com/problems/construct-binary-tree-from-string/
+ * Link: https://leetcode.com/problems/construct-binary-tree-from-string/?envType=weekly-question&envId=2026-12-06
  * Language: java
- * Date: 2026-04-03
+ * Date: 2026-12-06
  */
 
 /**
