@@ -4,10 +4,10 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 
 ## 📊 Statistics
 
-- **Total Problems Solved:** 590
+- **Total Problems Solved:** 591
 - **Easy:** 122 🟢
 - **Medium:** 318 🟡
-- **Hard:** 150 🔴
+- **Hard:** 151 🔴
 
 ## 📝 Problems
 
@@ -469,6 +469,7 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 | [1606. Find Servers That Handled Most Number of Requests](https://leetcode.com/problems/find-servers-that-handled-most-number-of-requests/?envType=daily-question&envId=2026-11-09) | 🔴 Hard | java | 2026-11-09 |
 | [1665. Minimum Initial Energy to Finish Tasks](https://leetcode.com/problems/minimum-initial-energy-to-finish-tasks/?envType=daily-question&envId=2026-05-12) | 🔴 Hard | java | 2026-05-12 |
 | [1872. Stone Game VIII](https://leetcode.com/problems/stone-game-viii/?envType=daily-question&envId=2026-08-24) | 🔴 Hard | java | 2026-08-24 |
+| [2097. Valid Arrangement of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/?envType=daily-question&envId=2026-12-06) | 🔴 Hard | java | 2026-12-06 |
 | [2267.  Check if There Is a Valid Parentheses String Path](https://leetcode.com/problems/check-if-there-is-a-valid-parentheses-string-path/?envType=daily-question&envId=2026-09-29) | 🔴 Hard | java | 2026-09-29 |
 | [2355. Maximum Number of Books You Can Take](https://leetcode.com/problems/maximum-number-of-books-you-can-take/?envType=weekly-question&envId=2026-09-01) | 🔴 Hard | java | 2026-09-01 |
 | [2361. Minimum Costs Using the Train Line](https://leetcode.com/problems/minimum-costs-using-the-train-line/?envType=weekly-question&envId=2026-10-01) | 🔴 Hard | java | 2026-10-01 |
