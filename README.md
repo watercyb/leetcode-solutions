@@ -4,8 +4,8 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 
 ## 📊 Statistics
 
-- **Total Problems Solved:** 595
-- **Easy:** 122 🟢
+- **Total Problems Solved:** 596
+- **Easy:** 123 🟢
 - **Medium:** 320 🟡
 - **Hard:** 153 🔴
 
@@ -129,6 +129,7 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 | [4116. Assign Umbrella on Rainy Days](https://leetcode.com/problems/assign-umbrella-on-rainy-days/) | 🟢 Easy | rust | 2026-11-24 |
 | [4120. Count Dominant Elements](https://leetcode.com/problems/count-dominant-elements/) | 🟢 Easy | swift | 2026-11-24 |
 | [4125. Find the Mirror Exception](https://leetcode.com/problems/find-the-mirror-exception/) | 🟢 Easy | rust | 2026-12-01 |
+| [4134. K-Step Array Simulation](https://leetcode.com/problems/k-step-array-simulation/) | 🟢 Easy | rust | 2026-12-07 |
 | [628. Maximum Product of Three Numbers](https://leetcode.com/problems/maximum-product-of-three-numbers/?envType=daily-question&envId=2026-07-26) | 🟢 Easy | java | 2026-07-26 |
 | [796. Rotate String](https://leetcode.com/problems/rotate-string/?envType=daily-question&envId=2026-05-03) | 🟢 Easy | java | 2026-05-03 |
 | [800. Similar RGB Color](https://leetcode.com/problems/similar-rgb-color/?envType=weekly-question&envId=2026-08-29) | 🟢 Easy | java | 2026-08-29 |
