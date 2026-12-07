@@ -4,10 +4,10 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 
 ## 📊 Statistics
 
-- **Total Problems Solved:** 594
+- **Total Problems Solved:** 595
 - **Easy:** 122 🟢
 - **Medium:** 320 🟡
-- **Hard:** 152 🔴
+- **Hard:** 153 🔴
 
 ## 📝 Problems
 
@@ -602,6 +602,7 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 | [4119. Minimum Set Bits in a Valid Integer](https://leetcode.com/problems/minimum-set-bits-in-a-valid-integer/) | 🔴 Hard | java | 2026-11-22 |
 | [4129. Count K-Products in Range](https://leetcode.com/problems/count-k-products-in-range/) | 🔴 Hard | java | 2026-12-03 |
 | [4133. Longest Mirror Subsequence](https://leetcode.com/problems/longest-mirror-subsequence/) | 🔴 Hard | java | 2026-12-06 |
+| [4137. Sort Array Using Prefix Reversals II](https://leetcode.com/problems/sort-array-using-prefix-reversals-ii/) | 🔴 Hard | python3 | 2026-12-07 |
 | [465. Optimal Account Balancing](https://leetcode.com/problems/optimal-account-balancing/?envType=weekly-question&envId=2026-10-11) | 🔴 Hard | java | 2026-10-13 |
 | [68. Text Justification](https://leetcode.com/problems/text-justification/) | 🔴 Hard | java | 2026-08-26 |
 | [940. Distinct Subsequences II](https://leetcode.com/problems/distinct-subsequences-ii/?envType=daily-question&envId=2026-09-07) | 🔴 Hard | java | 2026-09-07 |
