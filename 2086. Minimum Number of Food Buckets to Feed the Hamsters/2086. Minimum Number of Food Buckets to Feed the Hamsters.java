@@ -1,9 +1,9 @@
 /*
  * Problem: 2086. Minimum Number of Food Buckets to Feed the Hamsters
  * Difficulty: Medium
- * Link: https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/
+ * Link: https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/?envType=daily-question&envId=2026-12-07
  * Language: java
- * Date: 2026-04-23
+ * Date: 2026-12-07
  */
 
 class Solution {
