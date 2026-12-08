@@ -4,9 +4,9 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 
 ## 📊 Statistics
 
-- **Total Problems Solved:** 597
+- **Total Problems Solved:** 598
 - **Easy:** 123 🟢
-- **Medium:** 321 🟡
+- **Medium:** 322 🟡
 - **Hard:** 153 🔴
 
 ## 📝 Problems
@@ -422,6 +422,7 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 | [4121. Minimum Cost to Make All Array Elements Equal](https://leetcode.com/problems/minimum-cost-to-make-all-array-elements-equal/) | 🟡 Medium | csharp | 2026-11-25 |
 | [4126. Count Valid K-Distance Strings](https://leetcode.com/problems/count-valid-k-distance-strings/) | 🟡 Medium | swift | 2026-12-01 |
 | [4131. Decrypt the Message](https://leetcode.com/problems/decrypt-the-message/) | 🟡 Medium | swift | 2026-12-08 |
+| [4132. Valid Prefix Sum Rearrangement](https://leetcode.com/problems/valid-prefix-sum-rearrangement/) | 🟡 Medium | csharp | 2026-12-08 |
 | [453. Minimum Moves to Equal Array Elements](https://leetcode.com/problems/minimum-moves-to-equal-array-elements/?envType=daily-question&envId=2026-11-01) | 🟡 Medium | java | 2026-11-01 |
 | [453. Minimum Moves to Equal Array Elements](https://leetcode.com/problems/minimum-moves-to-equal-array-elements/?envType=daily-question&envId=2026-11-01) | 🟡 Medium | java | 2026-11-01 |
 | [462. Minimum Moves to Equal Array Elements II](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii/?envType=daily-question&envId=2026-11-02) | 🟡 Medium | java | 2026-11-02 |
