@@ -4,10 +4,10 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 
 ## 📊 Statistics
 
-- **Total Problems Solved:** 601
+- **Total Problems Solved:** 602
 - **Easy:** 123 🟢
 - **Medium:** 325 🟡
-- **Hard:** 153 🔴
+- **Hard:** 154 🔴
 
 ## 📝 Problems
 
@@ -479,6 +479,7 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 | [1872. Stone Game VIII](https://leetcode.com/problems/stone-game-viii/?envType=daily-question&envId=2026-08-24) | 🔴 Hard | java | 2026-08-24 |
 | [2097. Valid Arrangement of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/?envType=daily-question&envId=2026-12-06) | 🔴 Hard | java | 2026-12-06 |
 | [2267.  Check if There Is a Valid Parentheses String Path](https://leetcode.com/problems/check-if-there-is-a-valid-parentheses-string-path/?envType=daily-question&envId=2026-09-29) | 🔴 Hard | java | 2026-09-29 |
+| [2301. Match Substring After Replacement](https://leetcode.com/problems/match-substring-after-replacement/?envType=daily-question&envId=2026-12-09) | 🔴 Hard | java | 2026-12-09 |
 | [2355. Maximum Number of Books You Can Take](https://leetcode.com/problems/maximum-number-of-books-you-can-take/?envType=weekly-question&envId=2026-09-01) | 🔴 Hard | java | 2026-09-01 |
 | [2361. Minimum Costs Using the Train Line](https://leetcode.com/problems/minimum-costs-using-the-train-line/?envType=weekly-question&envId=2026-10-01) | 🔴 Hard | java | 2026-10-01 |
 | [2472. Maximum Number of Non-overlapping Palindrome Substrings](https://leetcode.com/problems/maximum-number-of-non-overlapping-palindrome-substrings/?envType=daily-question&envId=2026-09-15) | 🔴 Hard | java | 2026-09-15 |
