@@ -1,9 +1,9 @@
 /*
  * Problem: 2295. Replace Elements in an Array
  * Difficulty: Medium
- * Link: https://leetcode.com/problems/replace-elements-in-an-array/
+ * Link: https://leetcode.com/problems/replace-elements-in-an-array/?envType=daily-question&envId=2026-12-10
  * Language: java
- * Date: 2026-04-25
+ * Date: 2026-12-10
  */
 
 class Solution {
