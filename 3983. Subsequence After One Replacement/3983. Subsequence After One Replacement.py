@@ -1,9 +1,9 @@
 #
 # Problem: 3983. Subsequence After One Replacement
 # Difficulty: Medium
-# Link: https://leetcode.com/problems/subsequence-after-one-replacement/
+# Link: https://leetcode.com/problems/subsequence-after-one-replacement/?envType=daily-question&envId=2026-12-11
 # Language: python3
-# Date: 2026-07-13
+# Date: 2026-12-11
 
 
 class Solution:
