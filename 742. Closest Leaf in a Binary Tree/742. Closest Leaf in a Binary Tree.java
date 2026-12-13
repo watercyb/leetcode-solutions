@@ -1,9 +1,9 @@
 /*
  * Problem: 742. Closest Leaf in a Binary Tree
  * Difficulty: Medium
- * Link: https://leetcode.com/problems/closest-leaf-in-a-binary-tree/
+ * Link: https://leetcode.com/problems/closest-leaf-in-a-binary-tree/?envType=weekly-question&envId=2026-12-13
  * Language: java
- * Date: 2026-04-08
+ * Date: 2026-12-13
  */
 
 /**
