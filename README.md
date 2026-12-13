@@ -4,8 +4,8 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 
 ## 📊 Statistics
 
-- **Total Problems Solved:** 603
-- **Easy:** 123 🟢
+- **Total Problems Solved:** 604
+- **Easy:** 124 🟢
 - **Medium:** 326 🟡
 - **Hard:** 154 🔴
 
@@ -23,6 +23,7 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 | [1331. Rank Transform of an Array](https://leetcode.com/problems/rank-transform-of-an-array/?envType=daily-question&envId=2026-07-12) | 🟢 Easy | java | 2026-07-12 |
 | [1464. Maximum Product of Two Elements in an Array](https://leetcode.com/problems/maximum-product-of-two-elements-in-an-array/?envType=daily-question&envId=2026-07-27) | 🟢 Easy | java | 2026-07-27 |
 | [1614. Maximum Nesting Depth of the Parentheses](https://leetcode.com/problems/maximum-nesting-depth-of-the-parentheses/?envType=daily-question&envId=2026-09-28) | 🟢 Easy | java | 2026-09-28 |
+| [1844. Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/?envType=daily-question&envId=2026-12-13) | 🟢 Easy | rust | 2026-12-13 |
 | [1967. Number of Strings That Appear as Substrings in Word](https://leetcode.com/problems/number-of-strings-that-appear-as-substrings-in-word/?envType=daily-question&envId=2026-06-29) | 🟢 Easy | java | 2026-06-29 |
 | [1979. Find Greatest Common Divisor of Array](https://leetcode.com/problems/find-greatest-common-divisor-of-array/?envType=daily-question&envId=2026-07-18) | 🟢 Easy | java | 2026-07-18 |
 | [20. Valid Parentheses](https://leetcode.com/problems/valid-parentheses/?envType=daily-question&envId=2026-10-01) | 🟢 Easy | java | 2026-10-01 |
