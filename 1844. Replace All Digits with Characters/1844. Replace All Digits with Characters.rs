@@ -1,9 +1,9 @@
 /*
  * Problem: 1844. Replace All Digits with Characters
  * Difficulty: Easy
- * Link: https://leetcode.com/problems/replace-all-digits-with-characters/
+ * Link: https://leetcode.com/problems/replace-all-digits-with-characters/?envType=daily-question&envId=2026-12-13
  * Language: rust
- * Date: 2026-04-21
+ * Date: 2026-12-13
  */
 
 impl Solution {
