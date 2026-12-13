@@ -4,9 +4,9 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 
 ## 📊 Statistics
 
-- **Total Problems Solved:** 604
+- **Total Problems Solved:** 605
 - **Easy:** 124 🟢
-- **Medium:** 326 🟡
+- **Medium:** 327 🟡
 - **Hard:** 154 🔴
 
 ## 📝 Problems
@@ -440,6 +440,7 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 | [666. Path Sum IV](https://leetcode.com/problems/path-sum-iv/?envType=weekly-question&envId=2026-10-25) | 🟡 Medium | java | 2026-10-25 |
 | [678. Valid Parenthesis String](https://leetcode.com/problems/valid-parenthesis-string/?envType=daily-question&envId=2026-10-04) | 🟡 Medium | java | 2026-10-04 |
 | [723. Candy Crush](https://leetcode.com/problems/candy-crush/?envType=weekly-question&envId=2026-06-01) | 🟡 Medium | java | 2026-06-01 |
+| [742. Closest Leaf in a Binary Tree](https://leetcode.com/problems/closest-leaf-in-a-binary-tree/?envType=weekly-question&envId=2026-12-13) | 🟡 Medium | rust | 2026-12-13 |
 | [751. IP to CIDR](https://leetcode.com/problems/ip-to-cidr/?envType=weekly-question&envId=2026-09-22) | 🟡 Medium | java | 2026-09-22 |
 | [758. Bold Words in String](https://leetcode.com/problems/bold-words-in-string/?envType=weekly-question&envId=2026-07-22) | 🟡 Medium | java | 2026-07-22 |
 | [788. Rotated Digits](https://leetcode.com/problems/rotated-digits/?envType=daily-question&envId=2026-05-02) | 🟡 Medium | python3 | 2026-05-02 |
