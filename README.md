@@ -4,10 +4,10 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 
 ## 📊 Statistics
 
-- **Total Problems Solved:** 605
+- **Total Problems Solved:** 606
 - **Easy:** 124 🟢
 - **Medium:** 327 🟡
-- **Hard:** 154 🔴
+- **Hard:** 155 🔴
 
 ## 📝 Problems
 
@@ -480,6 +480,7 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 | [1606. Find Servers That Handled Most Number of Requests](https://leetcode.com/problems/find-servers-that-handled-most-number-of-requests/?envType=daily-question&envId=2026-11-09) | 🔴 Hard | java | 2026-11-09 |
 | [1665. Minimum Initial Energy to Finish Tasks](https://leetcode.com/problems/minimum-initial-energy-to-finish-tasks/?envType=daily-question&envId=2026-05-12) | 🔴 Hard | java | 2026-05-12 |
 | [1872. Stone Game VIII](https://leetcode.com/problems/stone-game-viii/?envType=daily-question&envId=2026-08-24) | 🔴 Hard | java | 2026-08-24 |
+| [2088. Count Fertile Pyramids in a Land](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/?envType=daily-question&envId=2026-12-14) | 🔴 Hard | java | 2026-12-14 |
 | [2097. Valid Arrangement of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/?envType=daily-question&envId=2026-12-06) | 🔴 Hard | java | 2026-12-06 |
 | [2267.  Check if There Is a Valid Parentheses String Path](https://leetcode.com/problems/check-if-there-is-a-valid-parentheses-string-path/?envType=daily-question&envId=2026-09-29) | 🔴 Hard | java | 2026-09-29 |
 | [2301. Match Substring After Replacement](https://leetcode.com/problems/match-substring-after-replacement/?envType=daily-question&envId=2026-12-09) | 🔴 Hard | java | 2026-12-09 |
