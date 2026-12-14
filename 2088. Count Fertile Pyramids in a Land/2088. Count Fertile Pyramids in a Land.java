@@ -1,9 +1,9 @@
 /*
  * Problem: 2088. Count Fertile Pyramids in a Land
  * Difficulty: Hard
- * Link: https://leetcode.com/problems/count-fertile-pyramids-in-a-land/
+ * Link: https://leetcode.com/problems/count-fertile-pyramids-in-a-land/?envType=daily-question&envId=2026-12-14
  * Language: java
- * Date: 2026-04-23
+ * Date: 2026-12-14
  */
 
 class Solution {
