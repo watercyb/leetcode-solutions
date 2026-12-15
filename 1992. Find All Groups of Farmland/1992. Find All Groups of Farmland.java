@@ -1,9 +1,9 @@
 /*
  * Problem: 1992. Find All Groups of Farmland
  * Difficulty: Medium
- * Link: https://leetcode.com/problems/find-all-groups-of-farmland/
+ * Link: https://leetcode.com/problems/find-all-groups-of-farmland/?envType=daily-question&envId=2026-12-15
  * Language: java
- * Date: 2026-04-22
+ * Date: 2026-12-15
  */
 
 class Solution {
