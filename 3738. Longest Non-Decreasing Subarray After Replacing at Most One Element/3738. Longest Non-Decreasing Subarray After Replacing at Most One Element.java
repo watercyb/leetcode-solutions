@@ -27,9 +27,8 @@ class Solution {
                 dp1 = 1;
                 nextDp3 = Math.max(nextDp3, 0);
             }
-            if (prv != Integer.MIN_VALUE && nextDp3 < 2) {
+            if (prv != Integer.MIN_VALUE && nextDp3 < 2)
                 nextDp3 = 2;
-            }
             dp3 = nextDp3;
             prv = num;
             res = Math.max(Math.max(Math.max(res, dp1), dp2), dp3);
