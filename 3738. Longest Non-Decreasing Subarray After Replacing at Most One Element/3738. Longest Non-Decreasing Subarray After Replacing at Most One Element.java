@@ -8,33 +8,31 @@
 
 class Solution {
     public int longestSubarray(int[] nums) {
-        int[] lefts = new int[nums.length];
-        int len = 1;
-        for (int i = 1; i < nums.length; i++) {
-            lefts[i] = len;
-            if (nums[i] >= nums[i - 1]) {
-                len++;
+        int dp1 = 0;
+        int dp2 = 0;
+        int min = Integer.MIN_VALUE;
+        int dp3 = 0;
+        int prv = Integer.MIN_VALUE;
+        int res = 0;
+        for (int num : nums) {
+            int nextDp3 = 0;
+            if (num >= min)
+                nextDp3 = dp2 + 1;
+            dp2 = dp1 + 1;
+            min = prv;
+            if (num >= prv) {
+                dp1++;
+                nextDp3 = Math.max(nextDp3, dp3 + 1);
             } else {
-                len = 1;
+                dp1 = 1;
+                nextDp3 = Math.max(nextDp3, 0);
             }
-        }
-        int[] rights = new int[nums.length];
-         len = 1;
-        for (int i = nums.length - 2; i >= 0; i--) {
-            rights[i] = len;
-            if (nums[i] <= nums[i + 1]) {
-                len++;
-            } else {
-                len = 1;
+            if (prv != Integer.MIN_VALUE && nextDp3 < 2) {
+                nextDp3 = 2;
             }
-        }
-        int res = Math.max(lefts[nums.length - 1], rights[0]) + 1;
-        for (int i = 1; i < nums.length - 1; i++) {
-            if (nums[i - 1] <= nums[i + 1]) {
-                res = Math.max(res, lefts[i] + rights[i] + 1);
-            } else {
-                res = Math.max(res, Math.max(lefts[i], rights[i ]) + 1);
-            }
+            dp3 = nextDp3;
+            prv = num;
+            res = Math.max(Math.max(Math.max(res, dp1), dp2), dp3);
         }
         return res;
     }
