@@ -1,9 +1,9 @@
 /*
  * Problem: 3738. Longest Non-Decreasing Subarray After Replacing at Most One Element
  * Difficulty: Medium
- * Link: https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/
+ * Link: https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/?envType=daily-question&envId=2026-12-16
  * Language: java
- * Date: 2026-05-10
+ * Date: 2026-12-16
  */
 
 class Solution {
