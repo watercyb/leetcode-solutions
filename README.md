@@ -4,10 +4,10 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 
 ## 📊 Statistics
 
-- **Total Problems Solved:** 615
+- **Total Problems Solved:** 616
 - **Easy:** 125 🟢
 - **Medium:** 334 🟡
-- **Hard:** 156 🔴
+- **Hard:** 157 🔴
 
 ## 📝 Problems
 
@@ -540,6 +540,7 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 | [3420. Count Non-Decreasing Subarrays After K Operations](https://leetcode.com/problems/count-non-decreasing-subarrays-after-k-operations/?envType=daily-question&envId=2026-11-13) | 🔴 Hard | java | 2026-11-13 |
 | [3441. Minimum Cost Good Caption](https://leetcode.com/problems/minimum-cost-good-caption/) | 🔴 Hard | java | 2026-05-07 |
 | [3474. Lexicographically Smallest Generated String](https://leetcode.com/problems/lexicographically-smallest-generated-string/) | 🔴 Hard | java | 2026-05-07 |
+| [3500. Minimum Cost to Divide Array Into Subarrays](https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/?envType=daily-question&envId=2026-12-18) | 🔴 Hard | java | 2026-12-18 |
 | [3501. Maximize Active Section with Trade II](https://leetcode.com/problems/maximize-active-section-with-trade-ii/) | 🔴 Hard | java | 2026-05-08 |
 | [3505. Minimum Operations to Make Elements Within K Subarrays Equal](https://leetcode.com/problems/minimum-operations-to-make-elements-within-k-subarrays-equal/?envType=daily-question&envId=2026-11-04) | 🔴 Hard | java | 2026-11-04 |
 | [3518. Smallest Palindromic Rearrangement II](https://leetcode.com/problems/smallest-palindromic-rearrangement-ii/?envType=daily-question&envId=2026-07-29) | 🔴 Hard | java | 2026-07-29 |
