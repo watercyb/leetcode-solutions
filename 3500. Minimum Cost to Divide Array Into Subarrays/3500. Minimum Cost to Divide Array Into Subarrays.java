@@ -1,9 +1,9 @@
 /*
  * Problem: 3500. Minimum Cost to Divide Array Into Subarrays
  * Difficulty: Hard
- * Link: https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/
+ * Link: https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/?envType=daily-question&envId=2026-12-18
  * Language: java
- * Date: 2026-05-07
+ * Date: 2026-12-18
  */
 
 class Solution {
