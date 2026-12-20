@@ -1,9 +1,9 @@
 /*
  * Problem: 2104. Sum of Subarray Ranges
  * Difficulty: Medium
- * Link: https://leetcode.com/problems/sum-of-subarray-ranges/
+ * Link: https://leetcode.com/problems/sum-of-subarray-ranges/?envType=daily-question&envId=2026-12-20
  * Language: java
- * Date: 2026-04-24
+ * Date: 2026-12-20
  */
 
 class Solution {
