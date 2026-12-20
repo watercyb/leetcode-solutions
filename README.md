@@ -4,9 +4,9 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 
 ## 📊 Statistics
 
-- **Total Problems Solved:** 617
+- **Total Problems Solved:** 618
 - **Easy:** 125 🟢
-- **Medium:** 335 🟡
+- **Medium:** 336 🟡
 - **Hard:** 157 🔴
 
 ## 📝 Problems
@@ -451,6 +451,7 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 | [742. Closest Leaf in a Binary Tree](https://leetcode.com/problems/closest-leaf-in-a-binary-tree/?envType=weekly-question&envId=2026-12-13) | 🟡 Medium | rust | 2026-12-13 |
 | [751. IP to CIDR](https://leetcode.com/problems/ip-to-cidr/?envType=weekly-question&envId=2026-09-22) | 🟡 Medium | java | 2026-09-22 |
 | [758. Bold Words in String](https://leetcode.com/problems/bold-words-in-string/?envType=weekly-question&envId=2026-07-22) | 🟡 Medium | java | 2026-07-22 |
+| [776. Split BST](https://leetcode.com/problems/split-bst/?envType=weekly-question&envId=2026-12-20) | 🟡 Medium | java | 2026-12-20 |
 | [788. Rotated Digits](https://leetcode.com/problems/rotated-digits/?envType=daily-question&envId=2026-05-02) | 🟡 Medium | python3 | 2026-05-02 |
 | [835. Image Overlap](https://leetcode.com/problems/image-overlap/?envType=daily-question&envId=2026-09-13) | 🟡 Medium | python3 | 2026-09-13 |
 | [856. Score of Parentheses](https://leetcode.com/problems/score-of-parentheses/?envType=daily-question&envId=2026-10-05) | 🟡 Medium | python3 | 2026-10-05 |
