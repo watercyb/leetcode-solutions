@@ -1,9 +1,9 @@
 /*
  * Problem: 776. Split BST
  * Difficulty: Medium
- * Link: https://leetcode.com/problems/split-bst/
+ * Link: https://leetcode.com/problems/split-bst/?envType=weekly-question&envId=2026-12-20
  * Language: java
- * Date: 2026-04-08
+ * Date: 2026-12-20
  */
 
 /**
