@@ -4,9 +4,9 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 
 ## 📊 Statistics
 
-- **Total Problems Solved:** 616
+- **Total Problems Solved:** 617
 - **Easy:** 125 🟢
-- **Medium:** 334 🟡
+- **Medium:** 335 🟡
 - **Hard:** 157 🔴
 
 ## 📝 Problems
@@ -182,6 +182,7 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 | [2086. Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/?envType=daily-question&envId=2026-12-07) | 🟡 Medium | java | 2026-12-07 |
 | [2095. Delete the Middle Node of a Linked List](https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/?envType=daily-question&envId=2026-06-15) | 🟡 Medium | java | 2026-06-15 |
 | [2095. Delete the Middle Node of a Linked List](https://leetcode.com/problems/delete-the-middle-node-of-a-linked-list/?envType=daily-question&envId=2026-06-15) | 🟡 Medium | java | 2026-06-15 |
+| [2104. Sum of Subarray Ranges](https://leetcode.com/problems/sum-of-subarray-ranges/?envType=daily-question&envId=2026-12-20) | 🟡 Medium | java | 2026-12-20 |
 | [2126. Destroying Asteroids](https://leetcode.com/problems/destroying-asteroids/?envType=daily-question&envId=2026-05-31) | 🟡 Medium | java | 2026-05-31 |
 | [2130. Maximum Twin Sum of a Linked List](https://leetcode.com/problems/maximum-twin-sum-of-a-linked-list/?envType=daily-question&envId=2026-06-14) | 🟡 Medium | java | 2026-06-14 |
 | [2161. Partition Array According to Given Pivot](https://leetcode.com/problems/partition-array-according-to-given-pivot/?envType=daily-question&envId=2026-06-08) | 🟡 Medium | java | 2026-06-08 |
