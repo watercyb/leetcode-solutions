@@ -1,9 +1,9 @@
 /*
  * Problem: 2060. Check if an Original String Exists Given Two Encoded Strings
  * Difficulty: Hard
- * Link: https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/
+ * Link: https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/?envType=daily-question&envId=2026-12-21
  * Language: java
- * Date: 2026-04-23
+ * Date: 2026-12-21
  */
 
 class Solution {
