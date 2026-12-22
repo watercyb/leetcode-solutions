@@ -1,9 +1,9 @@
 /*
  * Problem: 3545. Minimum Deletions for At Most K Distinct Characters
  * Difficulty: Easy
- * Link: https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/
+ * Link: https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/?envType=daily-question&envId=2026-12-22
  * Language: java
- * Date: 2026-05-08
+ * Date: 2026-12-22
  */
 
 class Solution {
