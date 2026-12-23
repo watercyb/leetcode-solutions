@@ -4,9 +4,9 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 
 ## 📊 Statistics
 
-- **Total Problems Solved:** 622
+- **Total Problems Solved:** 623
 - **Easy:** 127 🟢
-- **Medium:** 337 🟡
+- **Medium:** 338 🟡
 - **Hard:** 158 🔴
 
 ## 📝 Problems
@@ -439,6 +439,7 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 | [4140. Count Pairs With Equal Digit Sum and Index Gap](https://leetcode.com/problems/count-pairs-with-equal-digit-sum-and-index-gap/) | 🟡 Medium | swift | 2026-12-15 |
 | [4141. Longest Subsequence With Prime Differences II](https://leetcode.com/problems/longest-subsequence-with-prime-differences-ii/) | 🟡 Medium | kotlin | 2026-12-15 |
 | [4149. Sum of Subarray Extremum Ratios III](https://leetcode.com/problems/sum-of-subarray-extremum-ratios-iii/) | 🟡 Medium | csharp | 2026-12-23 |
+| [4150. Count Good Arrays](https://leetcode.com/problems/count-good-arrays/) | 🟡 Medium | javascript | 2026-12-23 |
 | [453. Minimum Moves to Equal Array Elements](https://leetcode.com/problems/minimum-moves-to-equal-array-elements/?envType=daily-question&envId=2026-11-01) | 🟡 Medium | java | 2026-11-01 |
 | [453. Minimum Moves to Equal Array Elements](https://leetcode.com/problems/minimum-moves-to-equal-array-elements/?envType=daily-question&envId=2026-11-01) | 🟡 Medium | java | 2026-11-01 |
 | [462. Minimum Moves to Equal Array Elements II](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii/?envType=daily-question&envId=2026-11-02) | 🟡 Medium | java | 2026-11-02 |
