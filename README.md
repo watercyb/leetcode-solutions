@@ -4,10 +4,10 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 
 ## 📊 Statistics
 
-- **Total Problems Solved:** 624
+- **Total Problems Solved:** 625
 - **Easy:** 127 🟢
 - **Medium:** 339 🟡
-- **Hard:** 158 🔴
+- **Hard:** 159 🔴
 
 ## 📝 Problems
 
@@ -498,6 +498,7 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 | [2060. Check if an Original String Exists Given Two Encoded Strings](https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/?envType=daily-question&envId=2026-12-21) | 🔴 Hard | java | 2026-12-21 |
 | [2088. Count Fertile Pyramids in a Land](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/?envType=daily-question&envId=2026-12-14) | 🔴 Hard | java | 2026-12-14 |
 | [2097. Valid Arrangement of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/?envType=daily-question&envId=2026-12-06) | 🔴 Hard | java | 2026-12-06 |
+| [2262. Total Appeal of A String](https://leetcode.com/problems/total-appeal-of-a-string/?envType=daily-question&envId=2026-12-23) | 🔴 Hard | java | 2026-12-23 |
 | [2267.  Check if There Is a Valid Parentheses String Path](https://leetcode.com/problems/check-if-there-is-a-valid-parentheses-string-path/?envType=daily-question&envId=2026-09-29) | 🔴 Hard | java | 2026-09-29 |
 | [2301. Match Substring After Replacement](https://leetcode.com/problems/match-substring-after-replacement/?envType=daily-question&envId=2026-12-09) | 🔴 Hard | java | 2026-12-09 |
 | [2355. Maximum Number of Books You Can Take](https://leetcode.com/problems/maximum-number-of-books-you-can-take/?envType=weekly-question&envId=2026-09-01) | 🔴 Hard | java | 2026-09-01 |
