@@ -1,9 +1,9 @@
 /*
  * Problem: 2262. Total Appeal of A String
  * Difficulty: Hard
- * Link: https://leetcode.com/problems/total-appeal-of-a-string/
+ * Link: https://leetcode.com/problems/total-appeal-of-a-string/?envType=daily-question&envId=2026-12-23
  * Language: java
- * Date: 2026-04-25
+ * Date: 2026-12-23
  */
 
 class Solution {
