@@ -13,7 +13,7 @@ class Solution {
         Arrays.fill(pos, -1);
         long res = 0;
         for (int i = 0; i < chrs.length; i++) {
-            res += (i - pos[chrs[i]]) * (chrs.length - i);
+            res += (long) (i - pos[chrs[i]]) * (chrs.length - i);
             pos[chrs[i]] = i;
         }
         return res;
