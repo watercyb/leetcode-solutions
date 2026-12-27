@@ -4,9 +4,9 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 
 ## 📊 Statistics
 
-- **Total Problems Solved:** 628
+- **Total Problems Solved:** 629
 - **Easy:** 128 🟢
-- **Medium:** 340 🟡
+- **Medium:** 341 🟡
 - **Hard:** 160 🔴
 
 ## 📝 Problems
@@ -193,6 +193,7 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 | [2256. Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/?envType=daily-question&envId=2026-12-08) | 🟡 Medium | javascript | 2026-12-08 |
 | [2295. Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/?envType=daily-question&envId=2026-12-10) | 🟡 Medium | java | 2026-12-10 |
 | [2333. Minimum Sum of Squared Difference](https://leetcode.com/problems/minimum-sum-of-squared-difference/?envType=daily-question&envId=2026-10-10) | 🟡 Medium | python3 | 2026-10-10 |
+| [2473. Minimum Cost to Buy Apples](https://leetcode.com/problems/minimum-cost-to-buy-apples/?envType=weekly-question&envId=2026-12-27) | 🟡 Medium | java | 2026-12-27 |
 | [2492. Minimum Score of a Path Between Two Cities](https://leetcode.com/problems/minimum-score-of-a-path-between-two-cities/?envType=daily-question&envId=2026-07-04) | 🟡 Medium | python3 | 2026-07-04 |
 | [2657. Find the Prefix Common Array of Two Arrays](https://leetcode.com/problems/find-the-prefix-common-array-of-two-arrays/?envType=daily-question&envId=2026-05-20) | 🟡 Medium | java | 2026-05-20 |
 | [2685. Count the Number of Complete Components](https://leetcode.com/problems/count-the-number-of-complete-components/?envType=daily-question&envId=2026-07-11) | 🟡 Medium | java | 2026-07-11 |
