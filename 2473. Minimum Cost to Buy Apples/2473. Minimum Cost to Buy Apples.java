@@ -1,9 +1,9 @@
 /*
  * Problem: 2473. Minimum Cost to Buy Apples
  * Difficulty: Medium
- * Link: https://leetcode.com/problems/minimum-cost-to-buy-apples/
+ * Link: https://leetcode.com/problems/minimum-cost-to-buy-apples/?envType=weekly-question&envId=2026-12-27
  * Language: java
- * Date: 2026-04-27
+ * Date: 2026-12-27
  */
 
 class Solution {
