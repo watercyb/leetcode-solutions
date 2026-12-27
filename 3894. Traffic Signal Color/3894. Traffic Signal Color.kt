@@ -1,9 +1,9 @@
 /*
  * Problem: 3894. Traffic Signal Color
  * Difficulty: Easy
- * Link: https://leetcode.com/problems/traffic-signal-color/
+ * Link: https://leetcode.com/problems/traffic-signal-color/?envType=daily-question&envId=2026-12-27
  * Language: kotlin
- * Date: 2026-05-11
+ * Date: 2026-12-27
  */
 
 class Solution {
