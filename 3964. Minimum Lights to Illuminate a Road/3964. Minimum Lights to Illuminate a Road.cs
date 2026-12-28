@@ -1,9 +1,9 @@
 /*
  * Problem: 3964. Minimum Lights to Illuminate a Road
  * Difficulty: Medium
- * Link: https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/
+ * Link: https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/?envType=daily-question&envId=2026-12-28
  * Language: csharp
- * Date: 2026-06-24
+ * Date: 2026-12-28
  */
 
 public class Solution {
