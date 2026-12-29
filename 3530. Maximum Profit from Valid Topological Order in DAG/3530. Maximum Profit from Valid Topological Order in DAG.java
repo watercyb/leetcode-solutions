@@ -1,9 +1,9 @@
 /*
  * Problem: 3530. Maximum Profit from Valid Topological Order in DAG
  * Difficulty: Hard
- * Link: https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/
+ * Link: https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/?envType=daily-question&envId=2026-12-29
  * Language: java
- * Date: 2026-05-08
+ * Date: 2026-12-29
  */
 
 class Solution {
