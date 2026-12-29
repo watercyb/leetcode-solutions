@@ -4,10 +4,10 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 
 ## 📊 Statistics
 
-- **Total Problems Solved:** 629
+- **Total Problems Solved:** 630
 - **Easy:** 128 🟢
 - **Medium:** 341 🟡
-- **Hard:** 160 🔴
+- **Hard:** 161 🔴
 
 ## 📝 Problems
 
@@ -559,6 +559,7 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 | [3518. Smallest Palindromic Rearrangement II](https://leetcode.com/problems/smallest-palindromic-rearrangement-ii/?envType=daily-question&envId=2026-07-29) | 🔴 Hard | java | 2026-07-29 |
 | [3518. Smallest Palindromic Rearrangement II](https://leetcode.com/problems/smallest-palindromic-rearrangement-ii/?envType=daily-question&envId=2026-07-29) | 🔴 Hard | java | 2026-07-29 |
 | [3525. Find X Value of Array II](https://leetcode.com/problems/find-x-value-of-array-ii/?envType=daily-question&envId=2026-09-22) | 🔴 Hard | java | 2026-09-22 |
+| [3530. Maximum Profit from Valid Topological Order in DAG](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/?envType=daily-question&envId=2026-12-29) | 🔴 Hard | java | 2026-12-29 |
 | [3534. Path Existence Queries in a Graph II](https://leetcode.com/problems/path-existence-queries-in-a-graph-ii/) | 🔴 Hard | java | 2026-05-08 |
 | [3562. Maximum Profit from Trading Stocks with Discounts](https://leetcode.com/problems/maximum-profit-from-trading-stocks-with-discounts/) | 🔴 Hard | java | 2026-05-08 |
 | [3614. Process String with Special Operations II](https://leetcode.com/problems/process-string-with-special-operations-ii/?envType=daily-question&envId=2026-06-17) | 🔴 Hard | java | 2026-06-17 |
