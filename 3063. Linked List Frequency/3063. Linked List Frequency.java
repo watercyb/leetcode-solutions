@@ -1,9 +1,9 @@
 /*
  * Problem: 3063. Linked List Frequency
  * Difficulty: Easy
- * Link: https://leetcode.com/problems/linked-list-frequency/
+ * Link: https://leetcode.com/problems/linked-list-frequency/?envType=weekly-question&envId=2027-01-01
  * Language: java
- * Date: 2026-05-03
+ * Date: 2027-01-01
  */
 
 /**
