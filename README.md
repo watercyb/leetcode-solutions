@@ -4,8 +4,8 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 
 ## 📊 Statistics
 
-- **Total Problems Solved:** 632
-- **Easy:** 130 🟢
+- **Total Problems Solved:** 633
+- **Easy:** 131 🟢
 - **Medium:** 341 🟡
 - **Hard:** 161 🔴
 
@@ -37,6 +37,7 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 | [2409. Count Days Spent Together](https://leetcode.com/problems/count-days-spent-together/?envType=daily-question&envId=2026-10-24) | 🟢 Easy | java | 2026-10-24 |
 | [2553. Separate the Digits in an Array](https://leetcode.com/problems/separate-the-digits-in-an-array/?envType=daily-question&envId=2026-05-11) | 🟢 Easy | java | 2026-05-11 |
 | [2778. Sum of Squares of Special Elements](https://leetcode.com/problems/sum-of-squares-of-special-elements/?envType=daily-question&envId=2026-10-11) | 🟢 Easy | java | 2026-10-11 |
+| [278. First Bad Version](https://leetcode.com/problems/first-bad-version/?envType=daily-question&envId=2027-01-01) | 🟢 Easy | java | 2027-01-01 |
 | [2784. Check if Array is Good](https://leetcode.com/problems/check-if-array-is-good/?envType=daily-question&envId=2026-05-14) | 🟢 Easy | java | 2026-05-14 |
 | [2822. Inversion of Object](https://leetcode.com/problems/inversion-of-object/) | 🟢 Easy | javascript | 2026-05-01 |
 | [2837. Total Traveled Distance](https://leetcode.com/problems/total-traveled-distance/) | 🟢 Easy | mysql | 2026-05-01 |
