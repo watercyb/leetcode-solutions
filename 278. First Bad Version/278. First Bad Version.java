@@ -1,9 +1,9 @@
 /*
  * Problem: 278. First Bad Version
  * Difficulty: Easy
- * Link: https://leetcode.com/problems/first-bad-version/
+ * Link: https://leetcode.com/problems/first-bad-version/?envType=daily-question&envId=2027-01-01
  * Language: java
- * Date: 2026-03-31
+ * Date: 2027-01-01
  */
 
 public class Solution extends VersionControl {
