@@ -4,8 +4,8 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 
 ## 📊 Statistics
 
-- **Total Problems Solved:** 633
-- **Easy:** 131 🟢
+- **Total Problems Solved:** 634
+- **Easy:** 132 🟢
 - **Medium:** 341 🟡
 - **Hard:** 161 🔴
 
@@ -24,6 +24,7 @@ My LeetCode solutions, automatically synced from [LeetCode](https://leetcode.com
 | [1464. Maximum Product of Two Elements in an Array](https://leetcode.com/problems/maximum-product-of-two-elements-in-an-array/?envType=daily-question&envId=2026-07-27) | 🟢 Easy | java | 2026-07-27 |
 | [1614. Maximum Nesting Depth of the Parentheses](https://leetcode.com/problems/maximum-nesting-depth-of-the-parentheses/?envType=daily-question&envId=2026-09-28) | 🟢 Easy | java | 2026-09-28 |
 | [1791. Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph/?envType=daily-question&envId=2026-12-31) | 🟢 Easy | java | 2026-12-31 |
+| [1796. Second Largest Digit in a String](https://leetcode.com/problems/second-largest-digit-in-a-string/?envType=daily-question&envId=2027-01-02) | 🟢 Easy | rust | 2027-01-02 |
 | [1844. Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/?envType=daily-question&envId=2026-12-13) | 🟢 Easy | rust | 2026-12-13 |
 | [1967. Number of Strings That Appear as Substrings in Word](https://leetcode.com/problems/number-of-strings-that-appear-as-substrings-in-word/?envType=daily-question&envId=2026-06-29) | 🟢 Easy | java | 2026-06-29 |
 | [1979. Find Greatest Common Divisor of Array](https://leetcode.com/problems/find-greatest-common-divisor-of-array/?envType=daily-question&envId=2026-07-18) | 🟢 Easy | java | 2026-07-18 |
