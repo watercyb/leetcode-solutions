@@ -1,9 +1,9 @@
 /*
  * Problem: 1796. Second Largest Digit in a String
  * Difficulty: Easy
- * Link: https://leetcode.com/problems/second-largest-digit-in-a-string/
+ * Link: https://leetcode.com/problems/second-largest-digit-in-a-string/?envType=daily-question&envId=2027-01-02
  * Language: rust
- * Date: 2026-04-20
+ * Date: 2027-01-02
  */
 
 impl Solution {
